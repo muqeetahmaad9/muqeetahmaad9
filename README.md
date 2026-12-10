@@ -10,7 +10,7 @@
   <a href="https://www.linkedin.com/in/muqeet--ahmad/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://muqeetahmaad-portfolio.netlify.app/">
+  <a href="https://muqeetahmad.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-00FFF2?style=for-the-badge&logo=googlechrome&logoColor=0d0221" />
   </a>
   <a href="mailto:muqeetahmad155@gmail.com">
@@ -35,7 +35,7 @@
 - 🔭 Passionate about **AI/ML**, and enjoy combining it with real-world **embedded & IoT** systems.
 - 🌱 Currently exploring machine learning, data-driven applications, and smart hardware projects.
 - 🛠️ Built projects spanning IoT (RFID access control, temperature monitoring), embedded systems (RTC digital clock), and applied ML/data apps (weather & news apps).
-- 🌐 Portfolio: [muqeetahmaad-portfolio.netlify.app](https://muqeetahmaad-portfolio.netlify.app/)
+- 🌐 Portfolio: [muqeetahmad.vercel.app](https://muqeetahmad.vercel.app/)
 - 📍 Based in Attock, Pakistan
 - 📫 Reach me at **muqeetahmad155@gmail.com**
 
